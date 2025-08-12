@@ -1,0 +1,30 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Builds
+dist/
+build/
+
+# Env
+.env
+frontend/.env
+backend/.env
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+logs
+*.log
+
+# Docker override
+docker-compose.override.yml
